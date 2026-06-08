@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: url(images/bg.png);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Oswald", sans-serif;
+}
+
+header {
+    background: linear-gradient(270deg, rgba(0, 100, 0, 0.623), rgb(255, 255, 255), rgba(0, 0, 0, 0.712));
+    padding: 1%;
+    margin: 2% 3%;
+    border-radius: 20px;
+    border: 3px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logoimg {
+    width: 75px;
+}
+
+.conteiner {
+    background: linear-gradient(to right, white, rgba(0, 128, 0, 0.767) );
+    padding: 3%;
+    margin: 5% 3%;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.conteiner p {
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    text-align: center;
+    font-weight: 900;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 900;
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nava {
+    color: black;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.nava:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    font-size: 55px;
+    padding-right: 65px;
+    background: linear-gradient(270deg, rgba(255, 0, 0, 0.801), rgba(255, 117, 117, 0.404), rgba(255, 0, 0, 0.801));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Playfair Display", serif;
+}
+
+footer {
+    background: linear-gradient(270deg, rgba(0, 100, 0, 0.623), rgb(255, 255, 255), rgba(0, 0, 0, 0.712));
+    padding: 1%;
+    margin: 2% 3%;
+    border-radius: 20px;
+    border: 3px solid black;
+    color: white;
+}
+
+
